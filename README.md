@@ -25,6 +25,7 @@ reliability **preventive instead of reactive**: spotting risk before it becomes 
 - 🔧 Defining SLOs/SLIs, leading P1/P2 incident response, and driving observability, CI/CD, IaC
   and GitOps at Lilly
 - 🤖 Evolving the CARE Framework: SRE practices for AI systems
+
 ---
 
 ## 🆕 Open Source — CARE Framework
@@ -175,10 +176,10 @@ Self-hosted AI context and prompt optimization platform designed to reduce LLM t
 ```
 2026 ──────────────────────────────────────────────────── present
   🔵  Eli Lilly and Company  |  Senior Principal Engineer, SRE
-      └─ Customer and patient focus AI-driven preventive reliability
+      └─ Customer- and patient-focused, AI-driven preventive reliability
       └─ Predictive dashboards, early-warning signals, SLO-based alerting
 
-2023 ──────────────────────────────────────────────────── 2026 (July)
+2023 ──────────────────────────────────────────────────── July 2026
   🟢  Cisco  |  Staff SRE & Security Engineer — Tech Lead
       └─ UOC (Agentic AI Platform) · ETD Infrastructure · FedRAMP
       └─ CARE Framework (open source) · AI reliability governance
@@ -217,8 +218,8 @@ Self-hosted AI context and prompt optimization platform designed to reduce LLM t
 | 🔷 | Microsoft Certified: Azure Administrator & Expert | Microsoft |
 | 🔧 | Certified Jenkins Engineer | CloudBees |
 | 🤖 | Generative AI Certification | Cisco |
-| 🔒 | Cybersecurity Tools and Essentials | IBM Coursera |
-| 🤖 | NVIDIA-Certified Associate | AI Infrastructure and Operations |
+| 🔒 | Cybersecurity Tools and Essentials | IBM (Coursera) |
+| 🤖 | NVIDIA-Certified Associate: AI Infrastructure and Operations | NVIDIA |
 
 ---
 
@@ -228,9 +229,9 @@ Self-hosted AI context and prompt optimization platform designed to reduce LLM t
 
 ---
 
-### 📑 [DS160 Filler](https://rahulchoudhari.github.io/ds160-filler/) — H1B DS-160 Filler
+### 📑 [DS160 Filler](https://rahulchoudhari.github.io/ds160-filler/) — H-1B DS-160 Filler
 
-Fill a new US visa DS-160 in minutes by reusing the one you submitted last time.
+Fill in a new US visa DS-160 form in minutes by reusing the one you submitted last time.
 
 ---
 
@@ -297,7 +298,7 @@ Six game modes for kindergarten & 1st grade. Uses deterministic logic (not ML) f
 ## 🎯 What I'm Working On
 
 - 🧠 **CARE v0.2** — Agentic AI reliability guide, LLM eval framework, prompt versioning SOP, industry-specific playbooks (Healthcare/FedRAMP/PCI DSS)
-- 🔁 Expanding the **UOC** with multi-agent orchestration and self-healing infrastructure capabilities
+- 🔭 **MefoLens**: scans a Git repo and generates its alerts, dashboards and runbooks as code (private, early testing)
 - 🔍 Exploring **SBOM** and software supply chain security integration into CI/CD pipelines
 - 📖 Deepening expertise in **FinOps** for multi-cloud cost governance at scale
 
@@ -307,7 +308,7 @@ Six game modes for kindergarten & 1st grade. Uses deterministic logic (not ML) f
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rahulchoudhari)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/choudharirahul)
 [![Email](https://img.shields.io/badge/Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dreamtechrc@gmail.com)
 [![CARE Framework](https://img.shields.io/badge/CARE%20on%20GitHub-1F4E79?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulchoudhari/Customer-AI-Reliability-Engineering)
 
