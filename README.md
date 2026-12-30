@@ -15,7 +15,7 @@
 
 I build reliable, secure platforms for patient-facing healthcare services, and I use AI to make
 reliability **preventive instead of reactive**: spotting risk before it becomes an incident.
-20+ years across SRE, security and platform engineering.
+20 years in IT, across systems administration, cloud, security and SRE.
 
 > *"Security and reliability aren't features you bolt on — they're foundations you architect from day one."*
 
@@ -38,7 +38,7 @@ reliability **preventive instead of reactive**: spotting risk before it becomes 
 
 > **Customer AI Reliability Engineering (CARE)** — SRE extended for the AI era.
 
-After 19 years in SRE and two years operating AI-driven platforms at Cisco, I kept hitting the same wall: **SRE doesn't have a chapter for AI failure modes.**
+After 19 years in IT and two years operating AI-driven platforms at Cisco, I kept hitting the same wall: **SRE doesn't have a chapter for AI failure modes.**
 
 LLM hallucinations. Prompt regressions. Agentic loops. AI systems confidently wrong. Customer environments that are your production. None of it is in the SRE handbook.
 
