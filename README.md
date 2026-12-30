@@ -78,6 +78,16 @@ Promise → Signals → Guardrails → Response → Learning
 
 ## 🚀 Flagship Projects
 
+#### 🔭 MefoLens: From Code to Live Monitoring (*Private, early testing*)
+
+Point it at a Git repo and it finds the API endpoints and error handling, maps what each part of the service depends on, and generates alerts, dashboards and runbooks as code. You review the plan before anything is deployed.
+
+**Works with:** OpenTofu or Terraform · Grafana (Datadog and Splunk Cloud in early testing)
+
+**Pipeline:** `Git Repo → Scan → Service Map → Review Plan → Deploy`
+
+Want a demo? [Message me on LinkedIn](https://linkedin.com/in/choudharirahul)
+
 #### ✨ Unified Operations Center (UOC) — *Cisco (Proprietary)*
 
 > A proprietary **Agentic AI platform** I architected at Cisco that serves as the single command center for security, compliance, and operations.
